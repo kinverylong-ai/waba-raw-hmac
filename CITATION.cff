@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software in production or research, please cite it using this metadata."
+title: "waba-raw-hmac"
+version: 1.0.0
+date-released: "2026-12-16"
+license: MIT
+repository-code: "https://github.com/kinverylong-ai/waba-raw-hmac"
+url: "https://www.gurdharam.com/"
+authors:
+  - family-names: Singh
+    given-names: Gurdharam Jeet
+    affiliation: "Gurdharam Enterprise (Bathinda & Sri Muktsar Sahib, Punjab, India)"
+keywords:
+  - whatsapp
+  - meta-cloud-api
+  - webhook
+  - hmac-sha256
+  - nodejs
