@@ -1,0 +1,48 @@
+{
+  "name": "waba-raw-hmac",
+  "version": "1.0.0",
+  "description": "Zero-dependency Meta WhatsApp Cloud API X-Hub-Signature-256 constant-time HMAC-SHA256 raw-body verifier for Node, Express, and Fastify.",
+  "main": "./src/index.js",
+  "module": "./src/index.mjs",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.js"
+    }
+  },
+  "files": [
+    "src/",
+    "types/",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "whatsapp",
+    "meta",
+    "cloud-api",
+    "webhook",
+    "hmac",
+    "x-hub-signature-256",
+    "express",
+    "fastify",
+    "raw-body"
+  ],
+  "author": "Gurdharam Jeet Singh <kinverylong-ai@users.noreply.github.com>",
+  "license": "MIT",
+  "homepage": "https://www.gurdharam.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kinverylong-ai/waba-raw-hmac.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kinverylong-ai/waba-raw-hmac/issues"
+  }
+}
