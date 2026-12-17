@@ -1,6 +1,6 @@
 {
   "name": "waba-raw-hmac",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Zero-dependency Meta WhatsApp Cloud API X-Hub-Signature-256 constant-time HMAC-SHA256 raw-body verifier for Node, Express, and Fastify.",
   "main": "./src/index.js",
   "module": "./src/index.mjs",
